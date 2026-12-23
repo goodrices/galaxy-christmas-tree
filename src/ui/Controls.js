@@ -187,7 +187,8 @@ export class Controls {
   }
 
   openBlessingModal() {
-    if (this.shared) return;
+    // 「祝福」入口已关闭：按钮隐藏且不再响应任何入口。
+    if (this.shared || this.btnBlessing.classList.contains('hidden')) return;
     this.cancelIntroPoetry();
     this.inputBlessingTo.value = this.blessing.to;
     this.inputBlessingBody.value = this.blessing.lines.join('\n');
