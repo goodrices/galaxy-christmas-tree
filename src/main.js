@@ -98,7 +98,7 @@ async function start() {
     },
     onIntroReveal: () => document.body.classList.remove('intro-pending'),
     onIntroComplete: () => {
-      controls?.playIntroPoetry();
+      // 开场只保留星河圣诞树与生长动画，不播放开场祝福文字/烟花。
       syncPlayback();
       handController.schedulePreload();
     },
